@@ -59,10 +59,11 @@ h2{font-family:var(--serif);font-size:clamp(28px,3.4vw,46px);line-height:1.15;fo
 /* hero */
 .hero{position:relative;overflow:hidden;padding:110px 0 90px;background:radial-gradient(900px 420px at 78% -10%,color-mix(in srgb,var(--accent) 16%,transparent),transparent 65%),var(--bg)}
 .hero .water{position:absolute;right:-40px;top:-30px;font-size:clamp(180px,26vw,420px);font-weight:900;color:var(--text);opacity:.045;line-height:1;pointer-events:none;user-select:none}
-.hero h1{font-family:var(--serif);font-size:min(calc((100vw - 56px)/6.3),175px);line-height:1.08;font-weight:900;letter-spacing:0;margin:24px 0 14px;max-width:none;white-space:nowrap}
-.hero h2{font-size:clamp(30px,3.8vw,54px);line-height:1.2;font-weight:900;margin:0 0 20px;letter-spacing:.5px}
+.hero h1{font-family:var(--serif);font-size:min(calc((100vw - 56px)/6.15),188px);line-height:1.08;font-weight:900;letter-spacing:0;margin:24px 0 14px;max-width:none;white-space:nowrap}
+.hero h2{font-size:clamp(30px,3.8vw,54px);line-height:1.22;font-weight:900;margin:0;letter-spacing:.5px}
 .hero h1 em,.hero h2 em{font-style:normal;background:linear-gradient(120deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero .copyline{color:var(--teal);font-size:clamp(19px,1.9vw,23px);font-weight:600;max-width:900px;margin-top:8px}
+.hero-rule{border:0;border-top:1px solid var(--line);margin:18px 0;max-width:1040px}
+.hero-line{font-family:var(--serif);font-size:clamp(30px,3.8vw,54px);line-height:1.28;font-weight:600;color:var(--teal);margin:0;max-width:1040px}
 .chips{display:grid;grid-template-columns:repeat(2,max-content);gap:10px 12px;margin:26px 0 30px;justify-content:start}
 .chip{border:1.5px solid var(--accent);border-radius:999px;padding:10px 22px;font-size:20px;font-weight:700;color:var(--text);background:color-mix(in srgb,var(--accent) 14%,transparent)}
 .cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:52px}
@@ -76,6 +77,8 @@ h2{font-family:var(--serif);font-size:clamp(28px,3.4vw,46px);line-height:1.15;fo
 .mod .num{font-family:var(--serif);font-size:36px;font-weight:900;line-height:1;color:var(--accent);min-width:56px}
 .mod h3{font-family:var(--serif);font-size:20px;font-weight:900;margin-bottom:2px}
 .mod .en{display:block;font-size:12px;font-weight:700;letter-spacing:2px;color:#b3a495;text-transform:uppercase;margin-bottom:8px}
+.who-art{width:72px;height:72px;border-radius:16px;overflow:hidden;margin-bottom:18px;box-shadow:0 12px 28px -14px var(--accent)}
+.who-art svg{display:block;width:72px;height:72px}
 .mod p{color:#5f594f;font-size:15.5px;font-weight:500;line-height:1.65}
 .res-title{font-family:var(--serif);font-size:clamp(22px,2.2vw,28px);font-weight:900;margin:56px 0 6px;color:var(--ink);display:flex;align-items:center;gap:12px}
 .res-title::before{content:"";width:34px;height:3px;background:var(--accent);border-radius:2px}
@@ -85,13 +88,13 @@ h2{font-family:var(--serif);font-size:clamp(28px,3.4vw,46px);line-height:1.15;fo
 .res .q{display:block;font-size:14px;color:#8a8175;font-weight:600;margin-bottom:4px}
 .res b{font-size:17px;color:var(--ink);font-weight:800}
 .res b i{font-style:normal;color:var(--accent)}
-.rights{margin-top:56px;border-radius:24px;padding:34px 36px;background:linear-gradient(120deg,var(--accent),var(--accent2));color:#fff;box-shadow:0 24px 60px -30px var(--accent)}
-.rights .tag{display:inline-block;font-size:13px;letter-spacing:3px;font-weight:800;border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:5px 14px;margin-bottom:18px}
-.rights h3{font-family:var(--serif);font-size:clamp(24px,2.6vw,32px);font-weight:900;margin-bottom:20px;color:#fff}
+.rights{margin-top:56px;border-radius:24px;padding:34px 36px;background:linear-gradient(120deg,var(--accent),var(--accent2));color:#2b160c;box-shadow:0 24px 60px -30px var(--accent)}
+.rights .tag{display:inline-block;font-size:13px;letter-spacing:3px;font-weight:800;color:#2b160c;border:1.5px solid rgba(43,22,12,.5);border-radius:999px;padding:5px 14px;margin-bottom:18px}
+.rights h3{font-family:var(--serif);font-size:clamp(24px,2.6vw,32px);font-weight:900;margin-bottom:20px;color:#2b160c}
 .right-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.rc{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:16px;padding:18px 20px}
-.rc b{display:block;font-size:clamp(26px,2.6vw,34px);font-weight:900;line-height:1.15;margin-bottom:4px}
-.rc span{font-size:14px;opacity:.95;font-weight:500;line-height:1.5}
+.rc{background:rgba(255,255,255,.34);border:1px solid rgba(255,255,255,.55);border-radius:16px;padding:18px 20px;color:#2b160c}
+.rc b{display:block;font-size:clamp(26px,2.6vw,34px);font-weight:900;line-height:1.15;margin-bottom:4px;color:#2b160c}
+.rc span{font-size:14px;opacity:.9;font-weight:600;line-height:1.5}
 /* plans */
 .plans{display:grid;grid-template-columns:minmax(0,680px);justify-content:center;gap:22px;margin-top:44px}
 .plan{position:relative;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:36px;display:flex;flex-direction:column;gap:16px}
@@ -100,6 +103,9 @@ h2{font-family:var(--serif);font-size:clamp(28px,3.4vw,46px);line-height:1.15;fo
 .plan h3{font-family:var(--serif);font-size:27px;font-weight:900}
 .plan .price{font-family:var(--serif);font-size:clamp(34px,3.6vw,48px);font-weight:900}
 .plan .price small{font-size:15px;color:var(--muted);font-weight:600}
+.plan .priceblock{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.plan .sale-tag{background:var(--accent);color:#fff;font-size:13px;font-weight:800;letter-spacing:1px;padding:4px 12px;border-radius:6px}
+.plan .oriprice{color:var(--muted);font-size:17px;font-weight:600;text-decoration:line-through}
 .plan ul{list-style:none;display:grid;gap:10px;margin:6px 0 10px}
 .plan li{display:flex;gap:10px;color:var(--muted);font-size:16px;font-weight:500}
 .plan li::before{content:"✓";color:var(--teal);font-weight:900}
@@ -166,15 +172,25 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-s
 }
 /* 手机端阅读优化 */
 @media(max-width:720px){
-  .hero h2{font-size:clamp(26px,7vw,34px)}
+  body{font-size:19px}
+  .hero h2,.hero-line{font-size:clamp(26px,7vw,34px)}
   h2{font-size:clamp(30px,7.6vw,40px)}
-  .lead{font-size:17px}
-  .card p{font-size:16px}
+  .lead{font-size:19px}
+  .card p{font-size:18px}
   .plan{padding:30px 24px}
-  .plan li{font-size:16px}
-  .btn{padding:16px 28px;font-size:17px}
-  summary{padding:20px;font-size:17px}
-  details p{font-size:16px}
+  .plan li{font-size:18px}
+  .btn{padding:18px 30px;font-size:18px}
+  summary{padding:22px;font-size:19px}
+  details p{font-size:18px}
+  .stage li{font-size:17px}
+  .big-nums span{font-size:17px}
+  .case .cap{font-size:17px}
+  .mod p{font-size:17px}
+  .mod .en{font-size:13px}
+  .res b{font-size:19px}
+  .res .q{font-size:15.5px}
+  .res-lead{font-size:16.5px}
+  .rc span{font-size:16px}
   .course-grid{grid-template-columns:1fr}
   .res-grid{grid-template-columns:1fr}
   .right-cards{grid-template-columns:1fr}
@@ -215,8 +231,10 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-s
     <span class="eyebrow">外贸私域 · 二奢/高奢出海</span>
     <h1>大圣外贸私域<br>专属课</h1>
     <h2 class="hero-sub">一部手机、不用英语，<em>把手表、LV 卖到海外</em></h2>
-    <p class="copyline">客户永远是你的，复购越做越多——私域打法，零基础 5 天上手。</p>
-    <p class="copyline">账号、货源、收款、工具一次配齐，学完还有一年陪跑。</p>
+    <hr class="hero-rule">
+    <p class="hero-line">客户永远是你的，复购越做越多——私域打法，零基础 5 天上手。</p>
+    <hr class="hero-rule">
+    <p class="hero-line">账号、货源、收款、工具一次配齐，学完还有一年陪跑。</p>
     <div class="chips"><span class="chip">零基础可学</span>
 <span class="chip">不需要会英文</span>
 <span class="chip">5 天核心课</span>
@@ -260,9 +278,9 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-s
     <span class="eyebrow">适合谁</span>
     <h2>这套打法适合谁</h2>
     <p class="lead">不用英语、认字就行。想多一份收入、每天能挤出 2 小时的人，最容易跑出来。</p>
-    <div class="grid g3" style="margin-top:40px"><div class="card"><h3>宝妈 / 想搞副业</h3><p>在家带娃也能做，客户在手机上聊，每天挤出 2 小时就能跑起来。</p></div>
-<div class="card"><h3>应届学生</h3><p>不知道毕业干什么？先学一门能落地的海外生意，不靠学历、不靠英语。</p></div>
-<div class="card"><h3>想转型的上班族</h3><p>30–40 岁，上班看不到头，想给自己留一条退路——私域客户越攒越多，收入越做越稳。</p></div></div>
+    <div class="grid g3" style="margin-top:40px"><div class="card"><div class="who-art"><svg viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" rx="16" fill="#ff5a36"/><circle cx="28" cy="24" r="8.5" fill="#fff"/><path d="M10.5 56c0-11 8-16.5 17.5-16.5S45.5 45 45.5 56h-35z" fill="#fff"/><circle cx="49" cy="37" r="6" fill="#ffe3d6"/><path d="M43.5 56c.3-7 2.8-11.5 5.5-11.5s5.2 4.5 5.5 11.5h-11z" fill="#ffe3d6"/></svg></div><h3>宝妈 / 想搞副业</h3><p>在家带娃也能做，客户在手机上聊，每天挤出 2 小时就能跑起来。</p></div>
+<div class="card"><div class="who-art"><svg viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" rx="16" fill="#ff5a36"/><circle cx="36" cy="29" r="8" fill="#fff"/><path d="M19 58c0-10 7.5-15 17-15s17 5 17 15H19z" fill="#fff"/><path d="M18 21.5 36 14.5l18 7L36 28.5l-18-7z" fill="#fff"/><path d="M50.5 22.5v9" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><circle cx="50.5" cy="33" r="1.9" fill="#fff"/></svg></div><h3>应届学生</h3><p>不知道毕业干什么？先学一门能落地的海外生意，不靠学历、不靠英语。</p></div>
+<div class="card"><div class="who-art"><svg viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" rx="16" fill="#ff5a36"/><circle cx="36" cy="25" r="8.5" fill="#fff"/><path d="M18 57c0-10.5 8-16 18-16s18 5.5 18 16H18z" fill="#fff"/><path d="M36 41.5 39.4 48 36 55.5 32.6 48 36 41.5z" fill="#ff8a3d"/></svg></div><h3>想转型的上班族</h3><p>30–40 岁，上班看不到头，想给自己留一条退路——私域客户越攒越多，收入越做越稳。</p></div></div>
   </div>
 </section>
 
@@ -276,7 +294,9 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-s
   <span class="badge">新手直接选这个</span>
   <span class="tier">全链路套餐</span>
   <h3>零基础，从搭号到出单</h3>
+  <div class="priceblock"><span class="sale-tag">限时优惠价</span>
   <div class="price">¥6,800<small>/ 全部课程</small></div>
+  <div class="oriprice">原价 ¥9,980</div></div>
   <ul><li>四大模块：搭号 / 自然流 / 聊单 / 投流</li><li>没有海外账号？手把手教会</li><li>没有货源？优质货源直接对接</li><li>不会收海外货款？收款方案全教</li><li>网络工具 + 环境一次配齐</li><li>5 天核心课 + 每周直播</li><li>一年陪跑，随时帮你调</li></ul>
 </div></div>
   </div>
