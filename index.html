@@ -60,9 +60,10 @@ h2{font-family:var(--serif);font-size:clamp(28px,3.4vw,46px);line-height:1.15;fo
 /* hero */
 .hero{position:relative;overflow:hidden;padding:110px 0 90px;background:radial-gradient(900px 420px at 78% -10%,color-mix(in srgb,var(--accent) 16%,transparent),transparent 65%),var(--bg)}
 .hero .water{position:absolute;right:-40px;top:-30px;font-size:clamp(180px,26vw,420px);font-weight:900;color:var(--text);opacity:.045;line-height:1;pointer-events:none;user-select:none}
-.hero h1{font-family:var(--serif);font-size:clamp(38px,5.6vw,84px);line-height:1.12;font-weight:900;letter-spacing:.5px;margin:22px 0 20px;max-width:900px}
-.hero h1 em{font-style:normal;background:linear-gradient(120deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero .lead{color:var(--teal);font-size:clamp(19px,1.9vw,23px);font-weight:600;max-width:860px;margin-top:6px}
+.hero h1{font-family:var(--serif);font-size:clamp(46px,7vw,100px);line-height:1.1;font-weight:900;letter-spacing:2px;margin:26px 0 14px;max-width:1000px}
+.hero h2{font-size:clamp(30px,3.8vw,54px);line-height:1.2;font-weight:900;margin:0 0 20px;letter-spacing:.5px}
+.hero h1 em,.hero h2 em{font-style:normal;background:linear-gradient(120deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .copyline{color:var(--teal);font-size:clamp(19px,1.9vw,23px);font-weight:600;max-width:900px;margin-top:8px}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 30px}
 .chip{border:1.5px solid var(--accent);border-radius:999px;padding:9px 20px;font-size:16px;font-weight:700;color:var(--text);background:color-mix(in srgb,var(--accent) 14%,transparent)}
 .cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:52px}
@@ -165,7 +166,8 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-s
 }
 /* 手机端阅读优化 */
 @media(max-width:720px){
-  .hero h1{font-size:clamp(40px,10.5vw,60px)}
+  .hero h1{font-size:clamp(32px,8.6vw,56px)}
+  .hero h2{font-size:clamp(26px,7vw,34px)}
   h2{font-size:clamp(30px,7.6vw,40px)}
   .lead{font-size:17px}
   .card p{font-size:16px}
@@ -212,8 +214,10 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-s
   <div class="water">S</div>
   <div class="wrap">
     <span class="eyebrow">外贸私域 · 二奢/高奢出海</span>
-    <h1>一部手机、不用英语，<em>把手表、LV 卖到海外</em></h1>
-    <p class="lead">客户永远是你的，复购越做越多——私域打法，零基础 5 天上手。账号、货源、收款、工具一次配齐，学完还有一年陪跑。</p>
+    <h1>大圣外贸私域专属课</h1>
+    <h2 class="hero-sub">一部手机、不用英语，<em>把手表、LV 卖到海外</em></h2>
+    <p class="copyline">客户永远是你的，复购越做越多——私域打法，零基础 5 天上手。</p>
+    <p class="copyline">账号、货源、收款、工具一次配齐，学完还有一年陪跑。</p>
     <div class="chips"><span class="chip">零基础可学</span>
 <span class="chip">不用英语</span>
 <span class="chip">5 天核心课</span>
