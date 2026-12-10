@@ -51,7 +51,7 @@ h2{font-family:var(--serif);font-size:var(--fs-h2);line-height:1.15;font-weight:
 .g4{grid-template-columns:repeat(4,1fr)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:transform .2s}
 .card:hover{transform:translateY(-3px)}
-.card h3{font-size:var(--fs-t3);font-weight:800;margin-bottom:8px}
+.card h3{font-family:var(--serif);font-size:var(--fs-t3);font-weight:900;margin-bottom:8px}
 .card p{color:var(--muted);font-size:var(--fs-body);font-weight:500}
 .cream.card{background:#fff;border-color:#e7e0d4;color:var(--ink)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 30px;border-radius:999px;font-weight:800;font-size:16px;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s}
@@ -186,15 +186,19 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-s
 /* 手机端阅读优化 */
 @media(max-width:720px){
   :root{
-    --fs-base:19px; --fs-lead:19px; --fs-body:18px; --fs-q:19px; --fs-a:18px;
+    --fs-base:19px; --fs-lead:19px; --fs-body:21px; --fs-q:21px; --fs-a:21px;
     --fs-head:clamp(24px,6vw,30px); --fs-h2:clamp(34px,8.6vw,44px);
   }
+  .hero h1{font-size:min(calc((100vw - 28px)/6),200px);margin-inline:-14px}
   .plan{padding:30px 24px}
   .btn{padding:18px 30px;font-size:18px}
   summary{padding:22px}
-  .stage li{font-size:17px}
-  .big-nums span{font-size:17px}
-  .case .cap{font-size:17px}
+  .stage li{font-size:21px}
+  .big-nums span{font-size:21px}
+  .case .cap{font-size:21px}
+  .card h3{font-size:var(--fs-h2)}
+  .plan h3{font-size:var(--fs-h2)}
+  .stage h3{font-size:var(--fs-h2)}
   .mod h3{font-size:var(--fs-h2)}
   .mod p{font-size:21px}
   .mod .en{font-size:13px}
