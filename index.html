@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1218">
+<title>一部手机、不用英语，把手表、LV 卖到海外 · 大圣外贸私域</title>
+<meta name="description" content="客户永远是你的，复购越做越多——私域打法，零基础 5 天上手。账号、货源、收款、工具一次配齐，学完还有一年陪跑。">
+<link rel="preconnect" href="https://fonts.loli.net" crossorigin>
+<link href="https://fonts.loli.net/css2?family=Noto+Serif+SC:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0f1218; --bg2:#161a22; --card:#1c212b; --line:#2a303c;
+  --text:#eef0f4; --muted:#9aa3b2; --accent:#ff5a36; --accent2:#ff8a3d;
+  --teal:#3ccfb4; --cream:#f6f1ea; --ink:#1d1d1f;
+  --max:1160px; --radius:20px;
+  --serif:"Noto Serif SC","Source Han Serif SC","思源宋体","Source Han Serif CN","Songti SC","STSong",serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.75;font-size:17px;font-weight:500;-webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--accent);font-size:14px;font-weight:700;letter-spacing:2px}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--accent)}
+section{padding:96px 0}
+h2{font-family:var(--serif);font-size:clamp(28px,3.4vw,46px);line-height:1.15;font-weight:900;margin:14px 0 18px;letter-spacing:.5px}
+.lead{color:var(--muted);font-size:clamp(17px,1.5vw,19px);font-weight:500;max-width:760px}
+.dark{background:var(--bg2)}
+.cream{background:var(--cream);color:var(--ink)}
+.cream .lead,.cream .muted{color:#5f594f}
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:transform .2s}
+.card:hover{transform:translateY(-3px)}
+.card h3{font-size:20px;font-weight:800;margin-bottom:8px}
+.card p{color:var(--muted);font-size:16px;font-weight:500}
+.cream.card{background:#fff;border-color:#e7e0d4;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 30px;border-radius:999px;font-weight:800;font-size:16px;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;box-shadow:0 10px 30px -10px var(--accent)}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-ghost{border:1px solid var(--line);color:var(--text)}
+.cream .btn-ghost{color:var(--ink);border-color:#d8d0c2}
+/* nav */
+.nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(12px);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;gap:28px;height:68px}
+.brand{font-family:var(--serif);font-weight:900;font-size:20px;letter-spacing:.5px;display:flex;align-items:center;gap:10px}
+.brand i{width:10px;height:10px;border-radius:3px;background:var(--accent)}
+.nav a.link{color:var(--muted);font-size:16px;font-weight:600}
+.nav a.link:hover{color:var(--text)}
+.nav .spacer{flex:1}
+.menu-toggle{display:none}
+.nav-mobile{display:none}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:110px 0 90px;background:radial-gradient(900px 420px at 78% -10%,color-mix(in srgb,var(--accent) 16%,transparent),transparent 65%),var(--bg)}
+.hero .water{position:absolute;right:-40px;top:-30px;font-size:clamp(180px,26vw,420px);font-weight:900;color:var(--text);opacity:.045;line-height:1;pointer-events:none;user-select:none}
+.hero h1{font-family:var(--serif);font-size:clamp(38px,5.6vw,84px);line-height:1.12;font-weight:900;letter-spacing:.5px;margin:22px 0 20px;max-width:900px}
+.hero h1 em{font-style:normal;background:linear-gradient(120deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{color:var(--teal);font-size:clamp(19px,1.9vw,23px);font-weight:600;max-width:860px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 30px}
+.chip{border:1.5px solid var(--accent);border-radius:999px;padding:9px 20px;font-size:16px;font-weight:700;color:var(--text);background:color-mix(in srgb,var(--accent) 14%,transparent)}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:52px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;max-width:880px}
+.stat{border:1px solid var(--line);border-radius:16px;padding:18px 20px;background:var(--card)}
+.stat b{display:block;font-size:clamp(22px,2.4vw,34px);font-weight:900;color:var(--accent)}
+.stat span{font-size:14px;color:var(--muted);font-weight:500}
+/* 课程详情 */
+.course-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:40px}
+.mod{display:flex;gap:18px;align-items:flex-start;background:#fff;border:1px solid #e7e0d4;border-radius:20px;padding:26px;color:var(--ink)}
+.mod .num{font-family:var(--serif);font-size:36px;font-weight:900;line-height:1;color:var(--accent);min-width:56px}
+.mod h3{font-family:var(--serif);font-size:20px;font-weight:900;margin-bottom:6px}
+.mod p{color:#5f594f;font-size:15.5px;font-weight:500;line-height:1.65}
+.res-title{font-family:var(--serif);font-size:clamp(22px,2.2vw,28px);font-weight:900;margin:56px 0 6px;color:var(--ink);display:flex;align-items:center;gap:12px}
+.res-title::before{content:"";width:34px;height:3px;background:var(--accent);border-radius:2px}
+.res-lead{color:#5f594f;font-size:15px;font-weight:500;margin-bottom:24px}
+.res-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.res{background:#fff;border:1px solid #e7e0d4;border-radius:16px;padding:18px 22px}
+.res .q{display:block;font-size:14px;color:#8a8175;font-weight:600;margin-bottom:4px}
+.res b{font-size:17px;color:var(--ink);font-weight:800}
+.res b i{font-style:normal;color:var(--accent)}
+.rights{margin-top:56px;border-radius:24px;padding:34px 36px;background:linear-gradient(120deg,var(--accent),var(--accent2));color:#fff;box-shadow:0 24px 60px -30px var(--accent)}
+.rights .tag{display:inline-block;font-size:13px;letter-spacing:3px;font-weight:800;border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:5px 14px;margin-bottom:18px}
+.rights h3{font-family:var(--serif);font-size:clamp(24px,2.6vw,32px);font-weight:900;margin-bottom:20px;color:#fff}
+.right-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rc{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:16px;padding:18px 20px}
+.rc b{display:block;font-size:clamp(26px,2.6vw,34px);font-weight:900;line-height:1.15;margin-bottom:4px}
+.rc span{font-size:14px;opacity:.95;font-weight:500;line-height:1.5}
+/* plans */
+.plans{display:grid;grid-template-columns:minmax(0,680px);justify-content:center;gap:22px;margin-top:44px}
+.plan{position:relative;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:36px;display:flex;flex-direction:column;gap:16px}
+.plan.pro{border:2px solid var(--accent);background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 10%,var(--card)),var(--card))}
+.plan .tier{font-size:13px;letter-spacing:2px;color:var(--accent);font-weight:800}
+.plan h3{font-family:var(--serif);font-size:27px;font-weight:900}
+.plan .price{font-family:var(--serif);font-size:clamp(34px,3.6vw,48px);font-weight:900}
+.plan .price small{font-size:15px;color:var(--muted);font-weight:600}
+.plan ul{list-style:none;display:grid;gap:10px;margin:6px 0 10px}
+.plan li{display:flex;gap:10px;color:var(--muted);font-size:16px;font-weight:500}
+.plan li::before{content:"✓";color:var(--teal);font-weight:900}
+.plan .spacer2{flex:1}
+.badge{position:absolute;top:-14px;right:28px;background:var(--accent);color:#fff;font-size:13px;font-weight:800;padding:6px 14px;border-radius:999px}
+.consult{margin-top:26px;display:flex;justify-content:space-between;align-items:center;gap:20px;border:1px dashed var(--line);border-radius:16px;padding:20px 26px;flex-wrap:wrap}
+/* table */
+.table{margin-top:44px;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.table .row{display:grid;grid-template-columns:1.4fr 1fr 1fr;border-bottom:1px solid var(--line)}
+.table .row:last-child{border-bottom:0}
+.table .row>div{padding:14px 18px;font-size:14px;color:var(--muted)}
+.table .row>div:first-child{color:var(--text);font-weight:700}
+.table .head>div{background:var(--bg2);font-weight:800;color:var(--text)}
+.table .row>div:last-child{background:color-mix(in srgb,var(--accent) 7%,transparent)}
+/* process */
+.stages{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.stage{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}
+.cream .stage{background:#fff;border-color:#e7e0d4;color:var(--ink)}
+.stage .n{font-size:13px;font-weight:900;letter-spacing:2px;color:var(--accent);margin-bottom:14px}
+.stage h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.stage ol{list-style:none;display:grid;gap:10px}
+.stage li{font-size:15px;color:var(--muted);font-weight:500;display:flex;gap:10px}
+.stage li i{color:var(--accent);font-style:normal;font-weight:900}
+/* proof */
+.big-nums{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.big-nums b{display:block;font-size:clamp(34px,4vw,56px);font-weight:900;line-height:1.1}
+.big-nums span{color:var(--muted);font-size:15px;font-weight:500}
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+.case{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
+.case .ph{aspect-ratio:4/3;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 18%,var(--card)),var(--card));display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px}
+.case .cap{padding:14px 18px;font-size:15px;font-weight:500;color:var(--muted)}
+/* faq */
+.faq{margin-top:36px;display:grid;gap:12px}
+details{border:1px solid var(--line);border-radius:14px;background:var(--card)}
+summary{cursor:pointer;padding:18px 22px;font-weight:800;font-size:17px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);font-size:22px;font-weight:400}
+details[open] summary::after{content:"−"}
+details p{padding:0 22px 20px;color:var(--muted);font-size:16px;font-weight:500}
+/* contact */
+.contact-card{border:1px solid var(--line);border-radius:24px;padding:48px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;background:radial-gradient(600px 300px at 90% 0%,color-mix(in srgb,var(--accent) 22%,transparent),transparent 70%)}
+.contact-card h2{margin-top:0}
+.qr{width:160px;height:160px;border-radius:16px;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:12px;text-align:center;background:#fff;color:#666}
+footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.fixed-cta{display:none}
+@media(max-width:960px){
+  .g4,.big-nums,.stats{grid-template-columns:repeat(2,1fr)}
+  .g3,.stages,.cases{grid-template-columns:1fr}
+  .plans{grid-template-columns:1fr}
+  .contact-card{grid-template-columns:1fr;padding:32px}
+}
+@media(max-width:720px){
+  section{padding:64px 0}
+  .nav-in .link,.nav-in .btn{display:none}
+  .menu-toggle{display:flex;margin-left:auto;width:40px;height:40px;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:10px;background:none;color:var(--text);font-size:18px;cursor:pointer}
+  .nav-mobile{display:none;position:fixed;inset:68px 0 auto 0;z-index:49;background:var(--bg2);border-bottom:1px solid var(--line);padding:12px 24px 20px;flex-direction:column;gap:4px}
+  .nav-mobile a{padding:12px 0;border-bottom:1px solid var(--line);color:var(--muted);font-weight:600}
+  .nav-mobile .btn{margin-top:12px}
+  .nav:has(#mt:checked) .nav-mobile{display:flex}
+  .g2{grid-template-columns:1fr}
+  .fixed-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 92%,transparent);border-top:1px solid var(--line);backdrop-filter:blur(10px)}
+  .fixed-cta .btn{width:100%}
+  footer{padding-bottom:90px}
+}
+/* 手机端阅读优化 */
+@media(max-width:720px){
+  .hero h1{font-size:clamp(40px,10.5vw,60px)}
+  h2{font-size:clamp(30px,7.6vw,40px)}
+  .lead{font-size:17px}
+  .card p{font-size:16px}
+  .plan{padding:30px 24px}
+  .plan li{font-size:16px}
+  .btn{padding:16px 28px;font-size:17px}
+  summary{padding:20px;font-size:17px}
+  details p{font-size:16px}
+  .course-grid{grid-template-columns:1fr}
+  .res-grid{grid-template-columns:1fr}
+  .right-cards{grid-template-columns:1fr}
+  .rights{padding:26px 22px}
+  .mod{padding:22px 20px;gap:14px}
+  .mod .num{font-size:30px;min-width:46px}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <input type="checkbox" id="mt" hidden>
+  <div class="wrap nav-in">
+    <div class="brand"><i></i>大圣外贸私域</div>
+    <a class="link" href="#courses">课程</a>
+    <a class="link" href="#who">适合谁</a>
+<a class="link" href="#plans">方案</a>
+<a class="link" href="#system">流程</a>
+<a class="link" href="#proof">案例</a>
+<a class="link" href="#faq">常见问题</a>
+    <span class="spacer"></span>
+    <label class="menu-toggle" for="mt">☰</label>
+  </div>
+  <div class="nav-mobile">
+    <a class="" href="#courses">课程</a>
+    <a class="" href="#who">适合谁</a>
+<a class="" href="#plans">方案</a>
+<a class="" href="#system">流程</a>
+<a class="" href="#proof">案例</a>
+<a class="" href="#faq">常见问题</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="water">S</div>
+  <div class="wrap">
+    <span class="eyebrow">外贸私域 · 二奢/高奢出海</span>
+    <h1>一部手机、不用英语，<em>把手表、LV 卖到海外</em></h1>
+    <p class="lead">客户永远是你的，复购越做越多——私域打法，零基础 5 天上手。账号、货源、收款、工具一次配齐，学完还有一年陪跑。</p>
+    <div class="chips"><span class="chip">零基础可学</span>
+<span class="chip">不用英语</span>
+<span class="chip">5 天核心课</span>
+<span class="chip">一年陪跑</span></div>
+  </div>
+</header>
+
+<section id="courses" class="cream">
+  <div class="wrap">
+    <span class="eyebrow">课程内容</span>
+    <h2>四大模块 + 配套资源，一次配齐</h2>
+    <p class="lead">学什么、给什么，全部列清楚。零基础一步步跟，卡在哪都有人管。</p>
+    <div class="course-grid">
+      <div class="mod"><div class="num">01</div><div><h3>从 0 搭号</h3><p>海外账号 + 网络环境 + 定位设置，一遍讲透（很多人卡在这一步）</p></div></div>
+      <div class="mod"><div class="num">02</div><div><h3>自然流爆款打法</h3><p>不投一分广告费也能一条素材几十万播放（学员实测近 50 万）</p></div></div>
+      <div class="mod"><div class="num">03</div><div><h3>聊单成交框架</h3><p>话术照着聊，老外下单、复购都找你</p></div></div>
+      <div class="mod"><div class="num">04</div><div><h3>投流放大</h3><p>会花钱才会赚钱——搭广告、投预算、选素材一次讲清</p></div></div>
+    </div>
+    <div class="res-title">没有？我们都有</div>
+    <p class="res-lead">给什么——配套资源全包，不用你自己找。</p>
+    <div class="res-grid">
+      <div class="res"><span class="q">没有海外账号？</span><b><i>手把手教会</i>，零基础也能搞定</b></div>
+      <div class="res"><span class="q">没有货源？</span><b><i>优质货源直接对接</i>，不用自己找</b></div>
+      <div class="res"><span class="q">不会收海外货款？</span><b><i>海外收款方案</i>全教</b></div>
+      <div class="res"><span class="q">网络工具不会弄？</span><b>工具 + 环境<i>一次配齐</i></b></div>
+    </div>
+    <div class="rights">
+      <span class="tag">学完不是结束</span>
+      <h3>课上学透，课后一年都有人管</h3>
+      <div class="right-cards">
+        <div class="rc"><b>5 天</b><span>核心课，四大模块一次学透</span></div>
+        <div class="rc"><b>每周</b><span>直播答疑，持续带节奏</span></div>
+        <div class="rc"><b>1 年</b><span>陪跑，流量爆了、掉了都有人帮你调</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="who">
+  <div class="wrap">
+    <span class="eyebrow">适合谁</span>
+    <h2>这套打法适合谁</h2>
+    <p class="lead">不用英语、认字就行。想多一份收入、每天能挤出 2 小时的人，最容易跑出来。</p>
+    <div class="grid g3" style="margin-top:40px"><div class="card"><h3>宝妈 / 想搞副业</h3><p>在家带娃也能做，客户在手机上聊，每天挤出 2 小时就能跑起来。</p></div>
+<div class="card"><h3>应届学生</h3><p>不知道毕业干什么？先学一门能落地的海外生意，不靠学历、不靠英语。</p></div>
+<div class="card"><h3>想转型的上班族</h3><p>30–40 岁，上班看不到头，想给自己留一条退路——私域客户越攒越多，收入越做越稳。</p></div></div>
+  </div>
+</section>
+
+<section id="plans" class="dark">
+  <div class="wrap">
+    <span class="eyebrow">方案</span>
+    <h2>一个套餐，全链路学透</h2>
+    <p class="lead">账号、自然流、聊单、投流四个模块全部包含，工具、货源、收款一次配齐，新手直接选这个。</p>
+    <div class="plans">
+<div class="plan pro">
+  <span class="badge">新手直接选这个</span>
+  <span class="tier">全链路套餐</span>
+  <h3>零基础，从搭号到出单</h3>
+  <div class="price">¥6,800<small>/ 全部课程</small></div>
+  <ul><li>四大模块：搭号 / 自然流 / 聊单 / 投流</li><li>没有海外账号？手把手教会</li><li>没有货源？优质货源直接对接</li><li>不会收海外货款？收款方案全教</li><li>网络工具 + 环境一次配齐</li><li>5 天核心课 + 每周直播</li><li>一年陪跑，随时帮你调</li></ul>
+</div></div>
+  </div>
+</section>
+
+<section id="system" class="cream">
+  <div class="wrap">
+    <span class="eyebrow">怎么跑</span>
+    <h2>5 天上完，一年陪跑</h2>
+    <p class="lead">课上把四块一次讲透，课后一年里流量爆了、掉了，都有人帮你调。</p>
+    <div class="stages">
+<div class="stage"><div class="n">01 · 搭号</div><h3>从 0 搭起</h3>
+  <ol><li><i>→</i>海外账号搭建</li><li><i>→</i>网络环境设置</li><li><i>→</i>账号定位与安全</li></ol>
+</div>
+
+<div class="stage"><div class="n">02 · 起量</div><h3>自然流爆款打法</h3>
+  <ol><li><i>→</i>不投广告也能起量</li><li><i>→</i>素材怎么做，一条几十万播放</li><li><i>→</i>聊单话术框架照着聊</li></ol>
+</div>
+
+<div class="stage"><div class="n">03 · 放大</div><h3>投流放大成交</h3>
+  <ol><li><i>→</i>广告怎么搭</li><li><i>→</i>素材怎么选</li><li><i>→</i>流量爆了/掉了怎么调</li></ol>
+</div></div>
+  </div>
+</section>
+
+<section id="proof" class="dark">
+  <div class="wrap">
+    <span class="eyebrow">结果</span>
+    <h2>已经跑出来的结果</h2>
+    <p class="lead">新手多数一个月见效。认真学，1–2 个月必出单——这门生意是可交付的。</p>
+    <div class="big-nums"><div><b>50 万</b><span>学员单条素材最高播放</span></div>
+<div><b>1 个月</b><span>多数新手见到效果</span></div>
+<div><b>1–2 个月</b><span>认真学必出单</span></div>
+<div><b>$5–8 万</b><span>单人外贸老手月入（行业实况）</span></div></div>
+    <div class="cases"><div class="case"><div class="ph">案例图</div><div class="cap">宝妈学员 · 零基础起步，聊单稳定出单</div></div>
+<div class="case"><div class="ph">案例图</div><div class="cap">学员 · 一条素材跑到近 50 万播放</div></div>
+<div class="case"><div class="ph">案例图</div><div class="cap">学员 · 上手快的首月出几千美金</div></div></div>
+  </div>
+</section>
+
+<section id="faq" class="dark" style="padding-top:0">
+  <div class="wrap">
+    <h2>常见问题</h2>
+    <div class="faq"><details><summary>不会英语能学吗？</summary><p>可以。老师自己也不会英语——认字就行，聊单有现成的话术框架，照着聊。</p></details>
+<details><summary>零基础能上手吗？</summary><p>能。账号、网络、定位都手把手教。很多人卡在第一步，我们一节课讲透。</p></details>
+<details><summary>需要多少启动资金？</summary><p>学费 6,800 元包含课程与工具支持。自然流打法 0 广告费也能起量，投流预算按你自己情况来，不是必选。</p></details>
+<details><summary>学多久能出单？</summary><p>上手快的第一个月出几千美金，个别首月破 1 万美金；认真学的话，1–2 个月必出单。</p></details>
+<details><summary>卖什么产品？</summary><p>以二奢/高奢切入（手表、LV、羽绒服），方法学会之后，卖二手车、家电、任何产品都能用。</p></details>
+<details><summary>一年陪跑是怎么陪？</summary><p>每周直播答疑，平时遇到问题随时问。流量爆了、掉了都有人帮你调，不是学完就散。</p></details>
+<details><summary>6,800 包含什么？</summary><p>四大模块 + 账号/货源/收款/工具支持 + 5 天核心课 + 每周直播 + 一年陪跑。</p></details></div>
+  </div>
+</section>
+
+
+<footer class="wrap" style="max-width:1160px;margin:0 auto;">
+  <span>© 2026 大圣外贸私域</span>
+  <span>课程效果因人而异，不构成任何收入承诺</span>
+</footer>
+
+
+</body>
+</html>
